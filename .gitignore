@@ -1,0 +1,7 @@
+node_modules/
+dist/
+invoices/
+.cache/
+.DS_Store
+.claude/
+invoice-config.json

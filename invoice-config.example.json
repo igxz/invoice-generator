@@ -1,0 +1,16 @@
+{
+  "lastInvoiceNumber": 0,
+  "defaultClient": "Your Client Name",
+  "sender": {
+    "name": "Your Name",
+    "irdNumber": "XX-XXX-XXX",
+    "phone": "000 000 0000",
+    "bankAccount": "XX-XXXX-XXXXXXX-XX"
+  },
+  "dueDateDays": 1,
+  "gstRate": 0,
+  "defaultFirstItem": {
+    "name": "Default Item",
+    "description": "Default description"
+  }
+}
